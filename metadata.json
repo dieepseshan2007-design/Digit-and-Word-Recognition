@@ -1,0 +1,7 @@
+{
+  "name": "Robust Word OCR: Sequence Recognition Engine",
+  "description": "A deep learning solution for recognizing full words and alphanumeric sequences in low-quality, blurred, and noisy images using CRNN and Transformers.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
